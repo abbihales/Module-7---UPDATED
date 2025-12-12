@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Rosewood School of Fine Arts</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" media="screen" href="css/styles.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div id="headerWrapper">
+        <header>
+            <!-- Pixel-density aware logo -->
+            <img 
+              src="images/admiess1x.png"
+              srcset="
+                images/admiess1x.png 1x,
+                images/admiss3x.png 2x,
+                images/admiss4x.png 3x
+              "
+              alt="Rosewood School of Fine Arts Logo"
+              class="logo"
+            >
+            <h1>Rosewood School of Fine Arts</h1>
+            <!-- Hamburger jumps to bottom navigation on small screens -->
+            <a href="#navWrapper" class="hamburger">&#9776;</a>
+        </header>
+    </div><!-- end header wrapper -->
+
+    <!-- Navigation at top for MEDIUM/LARGE, bottom for SMALL -->
+    <div id="navWrapper">
+        <nav>
+            <ul>
+                <li><a href="#">Students</a></li>
+                <li><a class="active" href="#">Apply</a></li>
+                <li><a href="#">Academics</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Tuition</a></li>
+            </ul>
+        </nav>
+    </div> <!-- end nav wrapper -->
+
+    <div id="mainWrapper">
+        <main id="main">
+            <h1>Apply</h1>
+
+            <form method="GET" action="thanks.html" class="myForm" autocomplete="on">
+                <h3>Contact Information</h3>
+                <label>First Name: <input type="text" name="fname" autocomplete="given-name" required
+                        title="Your first name here."></label>
+                <label>Last Name: <input type="text" name="lname" autocomplete="family-name" required
+                        title="Your last name here."></label>
+                <label>Cell Phone: <input type="tel" name="phone" autocomplete="tel" required
+                        title="Your cell phone number here."></label>
+                <label>Email: <input type="email" name="email" autocomplete="email" required
+                        title="Your email please!"></label>
+                
+                <label>Address: <input type="text" name="address" autocomplete="address-line1"
+                            title="Your address here."></label>
+                <label>City: <input type="text" name="city" autocomplete="address-level2"
+                            title="Your city here."></label>
+                <label>State: <input type="text" name="state" autocomplete="address-level1"
+                            title="Your state here."></label>
+                <label>Zip: <input type="text" name="zip" autocomplete="postal-code"
+                            title="Your zip code here."></label>
+
+                <h3>Communication Preferences</h3>
+                <label><input type="radio" name="contact-method" value="call"><span>Call</span></label>
+                <label><input type="radio" name="contact-method" value="text"><span>Text</span></label>
+                <label><input type="radio" name="contact-method" value="email"><span>Email</span></label>
+                <label><input type="radio" name="contact-method" value="mail"><span>Mail</span></label>
+
+                <h3>Previous Education</h3>
+                <label>
+                    <select name="previous-school" required>
+                        <option value="">Select Your Previous School</option>
+                        <option value="high-school">High School</option>
+                        <option value="community-college">Community College</option>
+                        <option value="art-academy">Art Academy / Art Institute</option>
+                        <option value="technical-school">Technical School</option>
+                        <option value="vocational-school">Vocational School</option>
+                        <option value="four-year-college">4-Year University</option>
+                        <option value="international-school">International School</option>
+                        <option value="homeschool">Homeschool</option>
+                        <option value="ged">GED Program</option>
+                        <option value="other">Other</option>
+                    </select>
+                </label>
+
+                <h3>High School Graduation Date</h3>
+                <label>Graduation Date: <input type="date" name="grad-date" required
+                        title="Select your high school graduation date."></label>
+
+                <h3>Education Completed</h3>
+                <label><input type="checkbox" name="edu" value="hs-diploma"><span>High School Diploma</span></label>
+                <label><input type="checkbox" name="edu" value="ged"><span>GED</span></label>
+                <label><input type="checkbox" name="edu" value="some-college"><span>Some College (No Degree)</span></label>
+                <label><input type="checkbox" name="edu" value="associate"><span>Associate Degree</span></label>
+                <label><input type="checkbox" name="edu" value="bachelor"><span>Bachelor's Degree</span></label>
+                <label><input type="checkbox" name="edu" value="master"><span>Master's Degree</span></label>
+                <label><input type="checkbox" name="edu" value="doctorate"><span>Doctorate / PhD</span></label>
+                <label><input type="checkbox" name="edu" value="tech-cert"><span>Technical Certificate</span></label>
+                <label><input type="checkbox" name="edu" value="vocational"><span>Vocational Training</span></label>
+                <label><input type="checkbox" name="edu" value="art-cert"><span>Art School Certificate</span></label>
+                <label><input type="checkbox" name="edu" value="other"><span>Other</span></label>
+
+                <h3>Account Information</h3>
+                <label>Username (5-10 letters)
+                    <input type="text" name="username" required pattern="[A-Za-z]{5,10}"
+                        title="Username must be 5-10 letters (uppercase or lowercase).">
+                </label>
+                <label>Password (6 or more characters)
+                    <input type="password" name="password" required minlength="6"
+                        title="Password must be at least 6 characters long.">
+                </label>
+
+                <input id="submit" type="submit" value="Create Account">
+            </form>
+        </main>
+    </div><!-- end main wrapper -->
+
+    <div id="footerWrapper">
+        <footer>
+            <p class="legal">&copy; 2025 &bull; Abbi Hales</p>
+        </footer>
+    </div> <!-- end footer wrapper -->
+
+</body>
+
+</html>
